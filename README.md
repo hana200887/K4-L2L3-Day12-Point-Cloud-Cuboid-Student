@@ -21,7 +21,7 @@ Các sơ đồ trong repo được vẽ lại trên nền trắng từ toạ đ�
 
 ## Vào bài
 
-1. Mở [https://cvat.note.transformerlabs.ai](https://cvat.note.transformerlabs.ai), đăng nhập bằng tài khoản lớp. **Username là MSSV** (ví dụ `2A202602041`).
+1. Mở [https://hana200887.github.io](https://hana200887.github.io), đăng nhập bằng tài khoản lớp. **Username là MSSV** (ví dụ `2A202602041`).
 2. Bấm tên tài khoản ở góc phải trên và chọn organization **`ai20k-labs`**. Job của bạn nằm trong organization này; nếu đang ở Personal workspace thì danh sách job sẽ trống.
 3. Mở mục **Jobs** (không mở mục Tasks). Bạn có **ba job**, mỗi job là một frame point cloud.
 4. Bấm vào thẻ job để vào trang vẽ. Địa chỉ đúng có dạng `/tasks/<số task>/jobs/<số job>`.
